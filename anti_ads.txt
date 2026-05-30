@@ -1,0 +1,9 @@
+!
+! Title: Kavex's Anti-ADs Blocklist
+! Description: Custom DNS Blocking for DNS like AdGuard
+! Version: 1.0.0.0
+! Homepage: https://github.com/Kavex/DNSBlocklist
+!
+! 
+!
+||doubleclick.net^
